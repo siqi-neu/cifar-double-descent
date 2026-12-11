@@ -1,0 +1,18 @@
+# 数据（运行时下载）
+data/
+*.pt
+*.pth
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# 产物：实验数据、图与报告不进仓库，只传代码
+results/
+figures/
+report/
+*.zip
+
+# macOS
+.DS_Store
