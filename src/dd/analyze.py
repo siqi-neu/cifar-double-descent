@@ -64,7 +64,7 @@ def fig_width(df):
     ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
     ax.set_xlabel("Parameters (log scale)")
     ax.set_ylabel("Error (%)")
-    ax.set_title("Model-wise double descent on CIFAR-10", fontsize=10)
+    ax.set_title("Test error vs model capacity (CIFAR-10)", fontsize=10)
     ax.grid(alpha=0.22, lw=0.5)
     ax.set_axisbelow(True)
     h, l = ax.get_legend_handles_labels()
